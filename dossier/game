@@ -1,0 +1,463 @@
+import random
+import outil
+import json
+import lucia
+import time
+
+with open("doc.json", "r", encoding="utf-8") as f:
+    DOC = json.load(f)
+
+def menu(ID) :
+    with open("Login.json", "r", encoding="utf-8") as f:
+        donnees = json.load(f)
+    bit = 0
+    if donnees[str(ID)]["level"] == 11 :
+        if input("Voulez vous recomencer le jeu de zero. (Y/None) : ").upper().strip() == "Y" :
+            level = 1
+    while bit != 1 :
+        outil.clear()
+        print("=== Jeu ===\n", "1. jouer")
+        level = donnees[str(ID)]["level"]
+        if level != 1 :
+            print(" 2. Charge level")
+        saisi = int(input("Chosir (0 pour revenir au menu precedant) : "))
+        if saisi == 0 :
+            return 0
+        elif saisi == 1 :
+            new_level = hasard(level)
+            if new_level == 11 :
+                print(lucia.Bo)
+                input("Merci d'avoir jouer retourne sur GTA VI petit gouner...")
+            if level == new_level - 1 :
+                donnees[str(ID)]["level"] = new_level
+                with open("Login.json", "w", encoding="utf-8") as f:
+                    json.dump(donnees, f, indent=4, ensure_ascii=False)
+        elif saisi == 2 :
+            if level != 1 :
+                while True :
+                    outil.clear()
+                    print("=== Charge un level ===" ) ; leveltemp = int(input(f"Choisir un level entre 1 et {level - 1} : "))
+                    if leveltemp >= level :
+                        input("Choisi un autre level...")
+                    else :    
+                        hasard(int(leveltemp))
+                        break
+            else :
+                new_level = hasard(int(level))
+                if new_level == 11 :
+                    print(lucia.Bo)
+                    input("Merci d'avoir jouer retourne sur GTA VI petit gouner...")
+                donnees[str(ID)]["level"] = new_level
+                with open("Login.json", "w", encoding="utf-8") as f:
+                    json.dump(donnees, f, indent=4, ensure_ascii=False)
+        else : 
+            input("Votre saisi est incorecte...")
+
+
+
+
+
+def hasard(level) :
+    if level == 1 :
+        valeur = random.randint(1,3)
+        return level1(valeur)
+    if level == 2 :
+        valeur = random.randint(1,3)
+        return level2(valeur)
+    if level == 3 :
+        valeur = random.randint(1,3)
+        return level3(valeur)
+    if level == 4 :
+        valeur = random.randint(1,3)
+        return level4(valeur)
+    if level == 5 :
+        valeur = random.randint(1,3)
+        return level5(valeur)
+    if level == 6 :
+        valeur = random.randint(1,3)
+        return level6(valeur)
+    if level == 7 :
+        valeur = random.randint(1,3)
+        return level7(valeur)
+    if level == 8 :
+        valeur = random.randint(1,3)
+        level8(valeur)
+        return level8(valeur)
+    if level == 9 :
+        valeur = random.randint(1,3)
+        return level9(valeur)
+    if level == 10 :
+        valeur = random.randint(1,3)
+
+        return level10(valeur)
+
+
+def porte(mdp,level,echec) :
+    outil.clear()
+    print("=== Porte ferme ===")
+    if input("Entre le code, si vous pensez avoir trouve : ") in mdp :
+        input("Bien jouer tu passe a la prochaine etape, bonne chance...")
+        return 1, level + 1, 0
+    else :
+        input("Retourne cherche...")
+        return 0, level, echec + 1
+
+
+def document(level, lieu, Nom) :
+    while True :
+        outil.clear()
+        print(f"=== {Nom} ===")
+        try :
+            doc = int(input("Choisir un point d'intère (1 à 5) : "))
+        except ValueError :
+            input('Choisi un document fait pas chier...')
+            continue
+        if doc == 0 :
+            return 0
+        elif doc == 1 :
+            outil.clear()
+            input(DOC[level][lieu]["1"])
+        elif doc == 2 :
+            outil.clear()
+            input(DOC[level][lieu]["2"])
+        elif doc == 3 :
+            outil.clear()
+            input(DOC[level][lieu]["3"])
+        elif doc == 4 :
+            outil.clear()
+            input(DOC[level][lieu]["4"])
+        elif doc == 5 :
+            outil.clear()
+            input(DOC[level][lieu]["5"])
+        else :
+            if lieu == "hall":
+                input("Pourtant le hall n'est pas si grand, fouille encore...")
+            elif lieu == "vestiaire" :
+                input("Le vestiaire est vraiment pas si grand, fouille encore...")
+            elif lieu == "salon" :
+                input("Le salon a encore tellement a t'offrir, fouille encore...")
+            elif lieu == "salleamanger" :
+                input("La salle à manger n'est pas assez remplie a ton goût, fouille encore...")
+            elif lieu == "cuisine" :
+                input("Ne vas pas te coupé en allant cherche par là, fouille encore...")
+            elif lieu == "cellier" :
+                input("C'est un beau bordel cette endroid ne t'egare pas, fouille encore...")
+            elif lieu == "bibliotheque" :
+                input("Que des livre quelle perte de temps, fouille encore...")
+            elif lieu == "bureau" :
+                input("Pour travaille je ne pense pas, fouille encore...")
+            elif lieu == "chambreenfant" :
+                input("Sa parait beaucoup plus grand quand on est plus jeune, fouille encore...")
+            elif lieu == "sallejeux" :
+                input("Sa ne range vraiment rien un enfant, fouille encore...")
+            elif lieu == "sallebain" :
+                input("Qui a laisse l'eau coulé, fouille encore...")
+            elif lieu == "buanderie" :
+                input("Il y a assez pour nourir un pays entier ici, fouille encore...")
+            elif lieu == "chambre" :
+                input("C'est quoi ç.. buerk, fouille encore...")
+            elif lieu == "dressing" :
+                input("Avec tous ça ils arrive a savoir quoi porté, fouille encore...")
+            elif lieu == "atelier" :
+                input("Quelle belle voiture, fouille encore...")
+            elif lieu == "serre" :
+                input("On est dans le repair de Ivy ou quoi, fouille encore...")
+            elif lieu == "observatoire" :
+                input("Elle sont belle les etoiles, fouille encore...")
+            elif lieu == "grenier" :
+                input("Attention au toile tu n'es pas peter, fouille encore...")
+            elif lieu == "cave" :
+                input("Un verre sa fait pas de mal je l'accord, fouille encore...")
+            elif lieu == "porte" :
+                input("C'est une porte tu cherche quoi serieux, fouille encore...")
+            
+
+def level1(valeur) :
+    test = 0
+    echec = 0
+    while 1 != test :
+        outil.clear()
+        if echec > 2 :
+            if "Y" == input("Voulais vous un indice ? : ").upper().strip() :
+                outil.clear() ; input(DOC["1"]["enigmes"][str(valeur)]["indice"])
+            else :
+                outil.clear()
+                print("T'a determination ne te sert a rien dans se jeu accepte l'indice a la prochaine erreur.")
+                time.sleep(3)
+        print(f"=== level 1 ===\n1. Hall\n2. Vestiaire\n3. Porte ferme\nVoicie l'enigme : {DOC["1"]["enigmes"][str(valeur)]["question"]}.")
+        try :
+            saisi = int(input("Vous pouvais cherche dans les salle pour vous echaper : "))
+        except ValueError :
+            continue
+        if saisi == 0 :
+            return 0
+        elif saisi == 1 :
+            document("1" , "hall", "Hall")
+        elif saisi == 2 :
+            document("1" , "vestiaire", "Vestiaire")
+        elif saisi == 3 :
+            test,level,echec = porte(DOC["1"]["enigmes"][str(valeur)]["reponses"], 1,echec)
+        else :
+            input("Reste dans la maison...")
+    return level
+
+def level2(valeur) :
+    test = 0
+    echec = 0
+    while 1 != test :
+        outil.clear()
+        if echec > 2 :
+            if "Y" == input("Voulais vous un indice ? : ").upper().strip() :
+                outil.clear() ; input(DOC["2"]["enigmes"][str(valeur)]["indice"])
+            else :
+                outil.clear()
+                print("T'a determination ne te sert a rien dans se jeu accepte l'indice a la prochaine erreur.")
+                time.sleep(3)
+        print(f"=== level 2 ===\n1. Salon\n2. Salle à manger\n3. Porte ferme\nVoicie l'enigme : {DOC["2"]["enigmes"][str(valeur)]["question"]}.")
+        try :
+            saisi = int(input("Vous pouvais cherche dans les salle pour vous echaper : "))
+        except ValueError :
+            continue
+        if saisi == 0 :
+            return 0
+        elif saisi == 1 :
+            document("2" , "salon", "Salon")
+        elif saisi == 2 :
+            document("2" , "salleamanger", "Salle à manger")
+        elif saisi == 3 :
+            test,level,echec = porte(DOC["2"]["enigmes"][str(valeur)]["reponses"], 2,echec)
+        else :
+            input("Reste dans la maison...")
+    return level
+
+def level3(valeur) :
+    test = 0
+    echec = 0
+    while 1 != test :
+        outil.clear()
+        if echec > 2 :
+            if "Y" == input("Voulais vous un indice ? : ").upper().strip() :
+                outil.clear() ; input(DOC["3"]["enigmes"][str(valeur)]["indice"])
+            else :
+                outil.clear()
+                print("T'a determination ne te sert a rien dans se jeu accepte l'indice a la prochaine erreur.")
+                time.sleep(3)
+        print(f"=== level 3 ===\n1. Cuisine\n2. Cellier\n3. Porte ferme\nVoicie l'enigme : {DOC["3"]["enigmes"][str(valeur)]["question"]}.")
+        try :
+            saisi = int(input("Vous pouvais cherche dans les salle pour vous echaper : "))
+        except ValueError :
+            continue
+        if saisi == 0 :
+            return 0
+        elif saisi == 1 :
+            document("3" , "cuisine", "Cusine")
+        elif saisi == 2 :
+            document("3" , "cellier", "Cellier")
+        elif saisi == 3 :
+            test,level,echec = porte(DOC["3"]["enigmes"][str(valeur)]["reponses"], 3,echec)
+        else :
+            input("Reste dans la maison...")
+    return level
+
+def level4(valeur) :
+    test = 0
+    echec = 0
+    while 1 != test :
+        outil.clear()
+        if echec > 2 :
+            if "Y" == input("Voulais vous un indice ? : ").upper().strip() :
+                outil.clear() ; input(DOC["4"]["enigmes"][str(valeur)]["indice"])
+            else :
+                outil.clear()
+                print("T'a determination ne te sert a rien dans se jeu accepte l'indice a la prochaine erreur.")
+                time.sleep(3)
+        print(f"=== level 4 ===\n1. Bibliotheque\n2. Bureau\n3. Porte ferme\nVoicie l'enigme : {DOC["4"]["enigmes"][str(valeur)]["question"]}.")
+        try :
+            saisi = int(input("Vous pouvais cherche dans les salle pour vous echaper : "))
+        except ValueError :
+            continue
+        if saisi == 0 :
+            return 0
+        elif saisi == 1 :
+            document("4" , "bibliotheque", "Bibliotheque")
+        elif saisi == 2 :
+            document("4" , "bureau", "Bureau")
+        elif saisi == 3 :
+            test,level,echec = porte(DOC["4"]["enigmes"][str(valeur)]["reponses"], 4,echec)
+        else :
+            input("Reste dans la maison...")
+    return level
+
+def level5(valeur) :
+    test = 0
+    echec = 0
+    while 1 != test :
+        outil.clear()
+        if echec > 2 :
+            if "Y" == input("Voulais vous un indice ? : ").upper().strip() :
+                outil.clear() ; input(DOC["5"]["enigmes"][str(valeur)]["indice"])
+            else :
+                outil.clear()
+                print("T'a determination ne te sert a rien dans se jeu accepte l'indice a la prochaine erreur.")
+                time.sleep(3)
+        print(f"=== level 5 ===\n1. Chambre d'enfant\n2. Salle de jeux\n3. Porte ferme\nVoicie l'enigme : {DOC["5"]["enigmes"][str(valeur)]["question"]}.") ; saisi = int(input("Vous pouvais cherche dans les salle pour vous echaper : "))
+        try :
+            saisi = int(input("Vous pouvais cherche dans les salle pour vous echaper : "))
+        except ValueError :
+            continue
+        if saisi == 0 :
+            return 0
+        elif saisi == 1 :
+            document("4" , "chambreenfant", "Chambre d'enfant")
+        elif saisi == 2 :
+            document("4" , "sallejeux", "Salle de jeux")
+        elif saisi == 3 :
+            test,level,echec = porte(DOC["5"]["enigmes"][str(valeur)]["reponses"], 5,echec)
+        else :
+            input("Reste dans la maison...")
+    return level
+
+def level6(valeur) :
+    test = 0
+    echec = 0
+    while 1 != test :
+        outil.clear()
+        if echec > 2 :
+            if "Y" == input("Voulais vous un indice ? : ").upper().strip() :
+                outil.clear() ; input(DOC["6"]["enigmes"][str(valeur)]["indice"])
+            else :
+                outil.clear()
+                print("T'a determination ne te sert a rien dans se jeu accepte l'indice a la prochaine erreur.")
+                time.sleep(3)
+        print(f"=== level 6 ===\n1. Salle de bain\n2. Buanderie\n3. Porte ferme\nVoicie l'enigme : {DOC["6"]["enigmes"][str(valeur)]["question"]}.")
+        try :
+            saisi = int(input("Vous pouvais cherche dans les salle pour vous echaper : "))
+        except ValueError :
+            continue
+        if saisi == 0 :
+            return 0
+        elif saisi == 1 :
+            document("4" , "sallebain", "Salle de bain")
+        elif saisi == 2 :
+            document("4" , "buanderie", "Buanderie")
+        elif saisi == 3 :
+            test,level,echec = porte(DOC["6"]["enigmes"][str(valeur)]["reponses"], 6,echec)
+        else :
+            input("Reste dans la maison...")
+    return level
+
+def level7(valeur) :
+    test = 0
+    echec = 0
+    while 1 != test :
+        outil.clear()
+        if echec > 2 :
+            if "Y" == input("Voulais vous un indice ? : ").upper().strip() :
+                outil.clear() ; input(DOC["7"]["enigmes"][str(valeur)]["indice"])
+            else :
+                outil.clear()
+                print("T'a determination ne te sert a rien dans se jeu accepte l'indice a la prochaine erreur.")
+                time.sleep(3)
+        print(f"=== level 7 ===\n1. Chambre\n2. Dressing\n3. Porte ferme\nVoicie l'enigme : {DOC["7"]["enigmes"][str(valeur)]["question"]}.")
+        try :
+            saisi = int(input("Vous pouvais cherche dans les salle pour vous echaper : "))
+        except ValueError :
+            continue
+        if saisi == 0 :
+            return 0
+        elif saisi == 1 :
+            document("4" , "chambre", "Chambre")
+        elif saisi == 2 :
+            document("4" , "dressing", "Dressing")
+        elif saisi == 3 :
+            test,level,echec = porte(DOC["7"]["enigmes"][str(valeur)]["reponses"], 7,echec)
+        else :
+            input("Reste dans la maison...")
+    return level
+
+def level8(valeur) :
+    test = 0
+    echec = 0
+    while 1 != test :
+        outil.clear()
+        if echec > 2 :
+            if "Y" == input("Voulais vous un indice ? : ").upper().strip() :
+                outil.clear() ; input(DOC["8"]["enigmes"][str(valeur)]["indice"])
+            else :
+                outil.clear()
+                print("T'a determination ne te sert a rien dans se jeu accepte l'indice a la prochaine erreur.")
+                time.sleep(3)
+        print(f"=== level 8 ===\n1. Atelier\n2. Serre\n3. Porte ferme\nVoicie l'enigme : {DOC["8"]["enigmes"][str(valeur)]["question"]}.")
+        try :
+            saisi = int(input("Vous pouvais cherche dans les salle pour vous echaper : "))
+        except ValueError :
+            continue
+        if saisi == 0 :
+            return 0
+        elif saisi == 1 :
+            document("4" , "atelier", "Atelier")
+        elif saisi == 2 :
+            document("4" , "serre", "Serre")
+        elif saisi == 3 :
+            test,level,echec = porte(DOC["8"]["enigmes"][str(valeur)]["reponses"], 8,echec)
+        else :
+            input("Reste dans la maison...")
+    return level
+
+def level9(valeur) :
+    test = 0
+    echec = 0
+    while 1 != test :
+        outil.clear()
+        if echec > 2 :
+            if "Y" == input("Voulais vous un indice ? : ").upper().strip() :
+                outil.clear() ; input(DOC["9"]["enigmes"][str(valeur)]["indice"])
+            else :
+                outil.clear()
+                print("T'a determination ne te sert a rien dans se jeu accepte l'indice a la prochaine erreur.")
+                time.sleep(3)
+        print(f"=== level 9 ===\n1. Grenier\n2. Observatoire\n3. Porte ferme\nVoicie l'enigme : {DOC["9"]["enigmes"][str(valeur)]["question"]}.")
+        try :
+            saisi = int(input("Vous pouvais cherche dans les salle pour vous echaper : "))
+        except ValueError :
+            continue
+        if saisi == 0 :
+            return 0
+        elif saisi == 1 :
+            document("4" , "grenier", "Grenier")
+        elif saisi == 2 :
+            document("4" , "observatoire", "Observatoire")
+        elif saisi == 3 :
+            test,level,echec = porte(DOC["9"]["enigmes"][str(valeur)]["reponses"], 9,echec)
+        else :
+            input("Reste dans la maison...")
+    return level
+
+def level10(valeur) :
+    test = 0
+    echec = 0
+    while 1 != test :
+        outil.clear()
+        if echec > 2 :
+            if "Y" == input("Voulais vous un indice ? : ").upper().strip() :
+                outil.clear() ; input(DOC["10"]["enigmes"][str(valeur)]["indice"])
+            else :
+                outil.clear()
+                print("T'a determination ne te sert a rien dans se jeu accepte l'indice a la prochaine erreur.")
+                time.sleep(3)
+        print(f"=== level 10 ===\n1. Cave\n2. Porte\n3. Rentre le dernier code\nVoicie l'enigme : {DOC["10"]["enigmes"][str(valeur)]["question"]}.")
+        try :
+            saisi = int(input("Vous pouvais cherche dans les salle pour vous echaper : "))
+        except ValueError :
+            continue
+        if saisi == 0 :
+            return 0
+        elif saisi == 1 :
+            document("4" , "cave", "Cave")
+        elif saisi == 2 :
+            document("4" , "porte", "Porte")
+        elif saisi == 3 :
+            test,level,echec = porte(DOC["10"]["enigmes"][str(valeur)]["reponses"], 10,echec)
+        else :
+            input("Reste dans la maison...")
+    return level
