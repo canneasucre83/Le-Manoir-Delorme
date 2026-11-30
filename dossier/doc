@@ -1,0 +1,413 @@
+{
+    "1": {
+        "hall": {
+            "1": "=== Mot d'accueil ===\nBienvenue au manoir Delorme.\nIci, les invités sont toujours comptés,\nla famille aussi.\n",
+            "2": "=== Portemanteau ===\nManteau rouge ..... 2 boutons\nManteau bleu ...... 5 boutons\nManteau vert ...... 3 boutons\nManteau noir ...... 4 boutons\n",
+            "3": "=== Horloge ===\nL'horloge du hall est arrêtée.\nLes aiguilles indiquent 7 h 15.\n",
+            "4": "=== Registre des invités ===\nLundi ...... 3 invités\nMardi ...... 1 invité\nMercredi ... 4 invités\nJeudi ...... 2 invités\n",
+            "5": "=== Tableau de famille ===\nLe père, la mère et leurs 2 enfants.\nSous le cadre : \"Nous sommes tous là.\"\n"
+        },
+        "vestiaire": {
+            "1": "=== Étiquettes des casiers ===\nCasier ROUGE = 1er chiffre\nCasier BLEU  = 2e chiffre\nCasier VERT  = 3e chiffre\n",
+            "2": "=== Porte-parapluies ===\n5 parapluies : 2 noirs, 1 jaune,\n1 rouge, 1 bleu.\n",
+            "3": "=== Note froissée ===\nLe plus grand ouvre toujours la marche,\nles autres suivent en descendant.\nLe plus petit reste dehors.\n",
+            "4": "=== Bottes ===\nUne paire en taille 42, une en 38.\nL'une n'est pas à sa place.\n",
+            "5": "=== Miroir ===\nÉcrit à l'envers sur la buée :\nSNOTUOB\n"
+        },
+        "enigmes": {
+            "1": {
+                "question": "Le casier du vestiaire s'ouvre avec un code à 3 chiffres. Les étiquettes et le miroir te disent où chercher.",
+                "reponses": [
+                    "253"
+                ],
+                "indice": "Lis le miroir de droite à gauche."
+            },
+            "2": {
+                "question": "La malle à chaussures attend 3 chiffres. Fie-toi seulement à la note froissée et au miroir.",
+                "reponses": [
+                    "543"
+                ],
+                "indice": "Il y a 4 manteaux, mais seulement 3 chiffres."
+            },
+            "3": {
+                "question": "Combien de personnes sont passées au manoir cette semaine ?",
+                "reponses": [
+                    "14"
+                ],
+                "indice": "Relis le mot d'accueil jusqu'au bout."
+            }
+        }
+    },
+    "2": {
+        "salon": {
+            "1": "=== Photo du dîner ===\n6 personnes autour de la table :\nAnne, Bruno, Claire, David, Emma, Félix.\n",
+            "2": "=== Lettre d'Anne ===\n\"J'étais assise juste en face de Bruno.\"\n",
+            "3": "=== Carnet de Claire ===\n\"Toute la soirée, j'avais David\nà ma gauche.\"\n",
+            "4": "=== Programme télé ===\n20h00  Journal (30 min)\n20h30  Film (durée : 1 h 45)\nEnsuite : Débat\n",
+            "5": "=== Coussins ===\n7 coussins sur le canapé.\n3 sont brodés : E, A, T.\n"
+        },
+        "salleamanger": {
+            "1": "=== Plan de table ===\nTable ronde, places numérotées de 1 à 6.\nLa place à DROITE = le numéro suivant,\nà GAUCHE = le numéro d'avant\n(après 6 vient 1).\nSe font face : 1-4, 2-5, 3-6.\nPlace 1 : réservée à Emma.\n",
+            "2": "=== Menu ===\nMenu unique, par personne :\nEntrée ... 12 euros\nPlat ..... 25 euros\nDessert ..  8 euros\n",
+            "3": "=== Note de Félix ===\n\"J'étais juste à droite d'Emma.\"\n",
+            "4": "=== Verres ===\nTous les verres sont vides,\nsauf celui de la place 4 : il est plein.\n",
+            "5": "=== Serviette brodée ===\n\"Le coupable a quitté la table au début\ndu film et n'est revenu qu'à la fin.\"\n"
+        },
+        "enigmes": {
+            "1": {
+                "question": "Le verre plein est celui du coupable. Qui est le coupable ?",
+                "reponses": [
+                    "david"
+                ],
+                "indice": "Place d'abord ceux dont tu es sûr : Emma, puis Félix."
+            },
+            "2": {
+                "question": "Le dîner a été payé d'avance. Combien a coûté le repas en tout, en euros ?",
+                "reponses": [
+                    "270"
+                ],
+                "indice": "Compte d'abord le prix d'un seul menu."
+            },
+            "3": {
+                "question": "À quelle heure le coupable est-il revenu à table ?",
+                "reponses": [
+                    "22h15",
+                    "22:15",
+                    "22h 15"
+                ],
+                "indice": "Cherche le document qui parle du film."
+            }
+        }
+    },
+    "3": {
+        "cuisine": {
+            "1": "=== Recette du gâteau (4 pers.) ===\nFarine ... 200 g\nOeufs .... 3\nSucre .... 100 g\nLait ..... 50 cl\n",
+            "2": "=== Post-it sur le frigo ===\n\"Gâteau pour la fête :\nnous serons 8 !\"\n",
+            "3": "=== Balance ===\nLa balance affiche : 150 g de sucre.\nÉtiquette : \"Attention, j'ajoute\ntoujours 30 g de trop.\"\n",
+            "4": "=== Minuteur ===\nCuisson : 35 min.\nFour lancé à 16h40.\n",
+            "5": "=== Liste de courses ===\nOeufs .... boîte de 6\nFarine ... paquet de 500 g\nSucre .... paquet de 1 kg\nLait ..... brique de 1 L\n"
+        },
+        "cellier": {
+            "1": "=== Étagère ===\nIl reste : 4 oeufs, 250 g de farine,\n300 g de sucre, 1 L de lait.\n",
+            "2": "=== Casier à bouteilles ===\nRangée A : 12 bouteilles\nRangée B :  9 bouteilles\nRangée C : 15 bouteilles\nUne bouteille sur trois est vide.\n",
+            "3": "=== Calendrier ===\nLa fête est entourée en rouge :\nsamedi 14.\n",
+            "4": "=== Cadenas ===\nUn cadenas à chiffres ferme\nla porte du jardin.\n",
+            "5": "=== Note de la cuisinière ===\n\"N'achète que ce qui manque,\net seulement en paquets entiers.\"\n"
+        },
+        "enigmes": {
+            "1": {
+                "question": "Combien de paquets faut-il acheter en tout pour le gâteau de la fête ? (une boîte, un paquet ou une brique = 1)",
+                "reponses": [
+                    "2"
+                ],
+                "indice": "Pour 8 personnes, c'est 2 fois la recette."
+            },
+            "2": {
+                "question": "Combien de grammes de sucre faut-il encore ajouter sur la balance pour le gâteau de la fête ?",
+                "reponses": [
+                    "80"
+                ],
+                "indice": "La balance ment un peu. De combien ?"
+            },
+            "3": {
+                "question": "Combien de bouteilles pleines reste-t-il dans le cellier ?",
+                "reponses": [
+                    "24"
+                ],
+                "indice": "Compte d'abord toutes les bouteilles."
+            }
+        }
+    },
+    "4": {
+        "bibliotheque": {
+            "1": "=== Étagère du haut ===\nDe gauche à droite :\n1. Silence\n2. Ombres\n3. Lumière\n4. Étoiles\n5. Ivresse\n6. Lointain\n",
+            "2": "=== Livre ouvert, page 42 ===\n\"Les initiales parlent plus fort\nque les titres.\"\n",
+            "3": "=== Marque-page ===\nUn marque-page dépasse du 4e livre\nde l'étagère du haut.\n",
+            "4": "=== Fiche de prêt ===\n\"Ombres\" emprunté par M. Delorme,\nrendu avec 3 jours de retard.\n",
+            "5": "=== Devinette gravée ===\nJe me lève sans bruit,\nje me couche en rougissant,\net sans moi rien ne pousse.\n"
+        },
+        "bureau": {
+            "1": "=== Machine à écrire ===\nDernière ligne tapée :\nA=1 B=2 C=3 ... Y=25 Z=26\n",
+            "2": "=== Agenda ===\nLundi : rendez-vous chez le notaire.\nMardi : rien.\n",
+            "3": "=== Coffre-fort ===\nCode numérique à 2 chiffres.\n",
+            "4": "=== Note dans le tiroir ===\n\"Pour le coffre, additionne\nle titre marqué, lettre par lettre.\"\n",
+            "5": "=== Lettre ===\n\"Le mot de passe de l'ordinateur\nest le titre du livre marqué.\"\n"
+        },
+        "enigmes": {
+            "1": {
+                "question": "Quel mot répond à la devinette gravée ? Les livres t'aident à l'écrire.",
+                "reponses": [
+                    "soleil"
+                ],
+                "indice": "Ne lis que la première lettre de chaque titre."
+            },
+            "2": {
+                "question": "Quel est le mot de passe de l'ordinateur ?",
+                "reponses": [
+                    "etoiles",
+                    "étoiles"
+                ],
+                "indice": "Cherche où est le marque-page."
+            },
+            "3": {
+                "question": "Quel est le code du coffre-fort ?",
+                "reponses": [
+                    "85"
+                ],
+                "indice": "Trouve d'abord le livre marqué, puis utilise la machine à écrire."
+            }
+        }
+    },
+    "5": {
+        "chambreenfant": {
+            "1": "=== Cahier d'école ===\nLeçon du jour : le code de César.\nOn décale chaque lettre dans l'alphabet.\nExemple avec un décalage de 1 :\nA devient B, B devient C...\n",
+            "2": "=== Dessin ===\nSigné : Lucas, 8 ans.\nTrois grandes flèches :  >  >  >\n",
+            "3": "=== Message sur le mur ===\nAu feutre, de la main de Lucas :\nSRUWH\n",
+            "4": "=== Boîte à musique ===\nElle joue 5 notes, puis s'arrête.\n",
+            "5": "=== Réveil ===\nRéglé sur 7 h 00.\n"
+        },
+        "sallejeux": {
+            "1": "=== Dé géant ===\nOn voit 3 faces : 2, 3 et 6.\n",
+            "2": "=== Règle du jeu ===\nSur un dé, deux faces opposées\nfont toujours 7.\n",
+            "3": "=== Plateau ===\nLe pion est sur la case 12.\nL'arrivée est la case 20.\n",
+            "4": "=== Ardoise ===\n\"Le code de la porte, c'est la somme\nde ce que le dé cache.\"\n",
+            "5": "=== Puzzle ===\nPuzzle de 48 pièces.\nIl en manque 1 sur 8.\nRègle de Lucas : le pion avance\nd'une case par pièce manquante.\n"
+        },
+        "enigmes": {
+            "1": {
+                "question": "Quel mot Lucas a-t-il écrit sur le mur avant de le coder ?",
+                "reponses": [
+                    "porte"
+                ],
+                "indice": "Compte les flèches du dessin. Pour décoder, recule au lieu d'avancer."
+            },
+            "2": {
+                "question": "Quel est le code de la porte de la salle de jeux ?",
+                "reponses": [
+                    "10"
+                ],
+                "indice": "Pour chaque face visible, cherche celle de derrière."
+            },
+            "3": {
+                "question": "En suivant la règle de Lucas, combien de cases reste-t-il au pion avant l'arrivée ?",
+                "reponses": [
+                    "2"
+                ],
+                "indice": "Combien de pièces manque-t-il au puzzle ?"
+            }
+        }
+    },
+    "6": {
+        "sallebain": {
+            "1": "=== Planning des douches ===\nOrdre : Papa, Maman, Léa, Tom.\n10 minutes chacun, sans pause.\nPremière douche : 6h30.\n",
+            "2": "=== Chauffe-eau ===\nAssez d'eau chaude pour 25 minutes\nde douche. Ensuite : eau froide.\n",
+            "3": "=== Brosses à dents ===\n4 brosses : bleue, rose, verte, jaune.\nLa rose est encore mouillée.\n",
+            "4": "=== Miroir embué ===\n\"Quelqu'un a crié au milieu\nde sa douche ce matin.\"\n",
+            "5": "=== Pèse-personne ===\nÉcran : Err\n"
+        },
+        "buanderie": {
+            "1": "=== Machine à laver ===\nProgramme : 1 h 20.\nLancé à 7h05.\n",
+            "2": "=== Étiquettes du linge ===\nLéa .... rose\nTom .... vert\nPapa ... bleu\nMaman .. jaune\n",
+            "3": "=== Sèche-linge ===\nDémarre tout seul quand la machine\nfinit. Durée : 50 min.\n",
+            "4": "=== Note sur la porte ===\n\"Prends ton linge sec avant de partir.\nDépart pour l'école : 9h00.\"\n",
+            "5": "=== Panier à chaussettes ===\nLa lumière est en panne. Dans le panier :\n3 rouges, 5 bleues, 2 blanches.\nOn les prend sans regarder.\n"
+        },
+        "enigmes": {
+            "1": {
+                "question": "Qui a crié au milieu de sa douche ?",
+                "reponses": [
+                    "léa",
+                    "lea"
+                ],
+                "indice": "Écris l'heure de début et de fin de chaque douche."
+            },
+            "2": {
+                "question": "À quelle heure le linge sera-t-il sec ?",
+                "reponses": [
+                    "9h15",
+                    "9:15",
+                    "09h15",
+                    "09:15"
+                ],
+                "indice": "Le sèche-linge ne démarre qu'après la machine."
+            },
+            "3": {
+                "question": "Dans le noir, combien de chaussettes faut-il prendre au minimum pour être sûr d'en avoir 2 de la même couleur ?",
+                "reponses": [
+                    "4"
+                ],
+                "indice": "Imagine que tu n'as vraiment pas de chance."
+            }
+        }
+    },
+    "7": {
+        "chambre": {
+            "1": "=== Journal de Mme Delorme ===\n15 mars 2019.\nMon collier a disparu cette nuit.\nTrois personnes sont entrées :\nle majordome, la cuisinière\net le jardinier.\n",
+            "2": "=== Déclaration du majordome ===\n\"Ce n'est pas moi.\"\n",
+            "3": "=== Déclaration de la cuisinière ===\n\"C'est le jardinier.\"\n",
+            "4": "=== Déclaration du jardinier ===\n\"La cuisinière ment.\"\n",
+            "5": "=== Note de l'inspecteur ===\nUn seul des trois dit la vérité.\n"
+        },
+        "dressing": {
+            "1": "=== Étagère à chaussures ===\n12 paires, rangées en 3 rangées\négales.\n",
+            "2": "=== Boîte à bijoux ===\nCadenas à 4 chiffres.\nGravé dessus : \"L'année de notre\nmariage.\"\n",
+            "3": "=== Photo de mariage ===\nAu dos, écrit le jour où le collier\na disparu : \"Déjà 25 ans de mariage !\"\n",
+            "4": "=== Robe de soirée ===\nDans la poche, un ticket de pressing.\nDate de dépôt : 0103 (format JJMM).\n",
+            "5": "=== Grand miroir ===\nUn mot collé dans un coin :\n\"Le vrai coupable porte des gants.\"\n"
+        },
+        "enigmes": {
+            "1": {
+                "question": "Qui a volé le collier ?",
+                "reponses": [
+                    "majordome",
+                    "le majordome"
+                ],
+                "indice": "Suppose que le coupable est X, puis compte combien de phrases sont vraies."
+            },
+            "2": {
+                "question": "Quel est le code de la boîte à bijoux ?",
+                "reponses": [
+                    "1994"
+                ],
+                "indice": "En quelle année la photo a-t-elle été annotée ?"
+            },
+            "3": {
+                "question": "Combien de jours avant la disparition du collier la robe a-t-elle été déposée au pressing ?",
+                "reponses": [
+                    "14"
+                ],
+                "indice": "JJ = le jour, MM = le mois."
+            }
+        }
+    },
+    "8": {
+        "atelier": {
+            "1": "=== Établi ===\nClés rangées dans l'ordre :\n6 mm, 8 mm, 11 mm, 15 mm, 20 mm, ...\nLa place suivante est vide.\n",
+            "2": "=== Boîte de vis ===\nCourtes : 2 cm. Moyennes : 4 cm.\nLongues : 8 cm.\n",
+            "3": "=== Plan d'étagère ===\nChaque planche est 2 fois plus longue\nque celle du dessus.\nCelle du haut mesure 15 cm.\n",
+            "4": "=== Note du bricoleur ===\n\"La clé qui manque à la suite\nouvre la serre.\"\n",
+            "5": "=== Pot de peinture ===\nRecette du vert :\n2 parts de bleu pour 3 parts de jaune.\n"
+        },
+        "serre": {
+            "1": "=== Carnet de fleurs ===\nJour 1 : 1 fleur\nJour 2 : 1 fleur\nJour 3 : 2 fleurs\nJour 4 : 3 fleurs\nJour 5 : 5 fleurs\n",
+            "2": "=== Arrosoir ===\n8 plantes. Chacune boit 250 ml\npar jour.\n",
+            "3": "=== Thermomètre ===\nMatin 12 C, midi 18 C, soir 15 C.\n",
+            "4": "=== Panneau ===\n\"Cueillette prévue le jour 8.\"\n",
+            "5": "=== Seau vide ===\n\"Pour repeindre la serre :\n10 litres de vert.\"\n"
+        },
+        "enigmes": {
+            "1": {
+                "question": "Quelle taille, en mm, fait la clé qui ouvre la serre ?",
+                "reponses": [
+                    "26",
+                    "26mm",
+                    "26 mm"
+                ],
+                "indice": "Regarde la différence entre deux clés qui se suivent."
+            },
+            "2": {
+                "question": "Combien de fleurs y aura-t-il le jour de la cueillette ?",
+                "reponses": [
+                    "21"
+                ],
+                "indice": "Additionne deux jours qui se suivent."
+            },
+            "3": {
+                "question": "Combien de litres de peinture jaune faut-il pour repeindre la serre ?",
+                "reponses": [
+                    "6"
+                ],
+                "indice": "Combien de parts y a-t-il en tout ?"
+            }
+        }
+    },
+    "9": {
+        "grenier": {
+            "1": "=== Vieille malle ===\nTrois cadenas : ROUGE, VERT, BLEU.\nChacun cache un chiffre de 1 à 9,\ntous différents.\nCode de la malle : rouge, vert, bleu.\n",
+            "2": "=== Papier n.1 ===\n\"Le rouge est le double du vert.\"\n",
+            "3": "=== Papier n.2 ===\n\"Le bleu, c'est le vert plus le rouge.\"\n",
+            "4": "=== Papier n.3 ===\n\"Les trois ensemble font 12.\"\n",
+            "5": "=== Carte du ciel ===\nUne constellation est entourée.\nÀ côté : \"7 étoiles, et elle\nmontre le nord.\"\n"
+        },
+        "observatoire": {
+            "1": "=== Télescope ===\nIl est pointé vers le nord.\n",
+            "2": "=== Journal d'observation ===\nNuit 1 :  3 étoiles filantes\nNuit 2 :  6 étoiles filantes\nNuit 3 : 12 étoiles filantes\n",
+            "3": "=== Horloge astronomique ===\nUne étoile repasse au même endroit\ntoutes les 4 heures.\nDernier passage : 21h.\n",
+            "4": "=== Atlas des constellations ===\nCassiopée ...... 5 étoiles\nPetite Ourse ... 7 étoiles\nLyre ........... 5 étoiles\nCygne .......... 9 étoiles\n",
+            "5": "=== Coffre de l'astronome ===\n\"Je m'ouvre avec le nombre d'étoiles\nfilantes de la nuit 5.\"\n"
+        },
+        "enigmes": {
+            "1": {
+                "question": "Quel est le code de la vieille malle ?",
+                "reponses": [
+                    "426"
+                ],
+                "indice": "Écris tout en fonction du vert."
+            },
+            "2": {
+                "question": "Quel nombre ouvre le coffre de l'astronome ?",
+                "reponses": [
+                    "48"
+                ],
+                "indice": "Compare la nuit 2 à la nuit 1."
+            },
+            "3": {
+                "question": "Quelle constellation est entourée sur la carte du ciel ?",
+                "reponses": [
+                    "petite ourse",
+                    "la petite ourse"
+                ],
+                "indice": "Ouvre l'atlas et compte."
+            }
+        }
+    },
+    "10": {
+        "cave": {
+            "1": "=== Porte de sortie (vue de la cave) ===\n\"Pour sortir, un mot de 5 lettres.\"\n",
+            "2": "=== Tonneaux ===\n5 tonneaux, chacun marqué d'une lettre :\nB ... 10 litres\nL ... 20 litres\nE ... 30 litres\nR ... 40 litres\nI ... 50 litres\n",
+            "3": "=== Papier sur un tonneau ===\n\"Le L ouvre la marche,\nle E la ferme.\"\n",
+            "4": "=== Papier par terre ===\n\"Le B suit le I de tout près.\"\n",
+            "5": "=== Papier coincé dans un mur ===\n\"Le R se colle juste avant le E.\"\n"
+        },
+        "porte": {
+            "1": "=== Clavier ===\nLe clavier accepte un mot\nou un nombre.\n",
+            "2": "=== Lettre du propriétaire ===\n\"Si tu lis ceci, tu as traversé\ntoute la maison. Le nombre de sortie :\nadditionne les litres des tonneaux\nmarqués d'une voyelle.\"\n",
+            "3": "=== Lampe au-dessus de la porte ===\nElle clignote sans arrêt\n(. = court, - = long) :\n.-..  ..  -...  .-.  .\n",
+            "4": "=== Table gravée dans le mur ===\nA .-     B -...   E .\nI ..     L .-..   O ---\nR .-.    S ...    T -\n",
+            "5": "=== Paillasson ===\n\"Ici, rien n'est fermé pour toujours.\"\n"
+        },
+        "enigmes": {
+            "1": {
+                "question": "Quel mot ouvre la porte de sortie ?",
+                "reponses": [
+                    "libre"
+                ],
+                "indice": "Place d'abord la première et la dernière lettre."
+            },
+            "2": {
+                "question": "Quel nombre faut-il taper sur le clavier pour sortir ?",
+                "reponses": [
+                    "80"
+                ],
+                "indice": "Quelles lettres sont des voyelles ?"
+            },
+            "3": {
+                "question": "Quel message la lampe envoie-t-elle ?",
+                "reponses": [
+                    "libre"
+                ],
+                "indice": "Les espaces séparent les lettres."
+            }
+        }
+    },
+    "credit": "==============================================\n              CANNE STUDIO\n               présente\n==============================================\n\n          LE MANOIR DELORME\n       Un jeu d'énigmes en Python\n\n----------------------------------------------\n\n  DÉVELOPPEMENT\n      Téo Facchin\n\n  PROGRAMMATION DU JEU\n      Téo Facchin\n\n  SYSTÈME DE COMPTES & SÉCURITÉ\n      Téo Facchin\n\n  GESTION DES SAUVEGARDES\n      Téo Facchin\n\n  INTERFACE EN LIGNE DE COMMANDE\n      Téo Facchin\n\n  TESTS & CHASSE AUX BUGS\n      Téo Facchin\n\n----------------------------------------------\n\n  SCÉNARIO & ÉNIGMES\n      Claude (Anthropic)\n\n  CONCEPTION DES NIVEAUX\n      Claude (Anthropic)\n\n----------------------------------------------\n\n  OUTILS\n      Python, VS Code\n\n  REMERCIEMENTS\n      Aux joueurs qui ont réussi à sortir\n      du manoir... et à ceux qui y sont\n      encore.\n\n==============================================\n      (c) 2026 Canne Studio\n      Merci d'avoir joué !\n==============================================" ,
+    "regles": "==============================================\n           REGLES DU JEU\n         LE MANOIR DELORME\n==============================================\n\n  L'HISTOIRE\n  Tu te réveilles dans le manoir Delorme.\n  Toutes les portes sont fermées à clé.\n  Traverse les 10 niveaux pour sortir.\n\n----------------------------------------------\n\n  LE BUT\n  Chaque niveau cache une porte fermée.\n  Pour l'ouvrir, résous l'énigme du niveau.\n  L'énigme est tirée au hasard parmi 3 :\n  rejouer un niveau peut en donner une autre.\n\n----------------------------------------------\n\n  LA NAVIGATION\n  - Tape le numéro d'un choix, puis Entrée.\n  - 0 = revenir en arrière / quitter.\n  \n----------------------------------------------\n\n  DANS UN NIVEAU\n  - Chaque niveau a 2 pièces à fouiller.\n  - Chaque pièce contient 5 documents.\n  - Choisis une pièce, puis un document\n    (1 à 5) pour le lire.\n  - Quand tu as trouvé, va à la porte\n    et tape ta réponse.\n\n----------------------------------------------\n\n  LES REPONSES\n  - Un nombre, un mot ou une heure.\n  - Majuscules et minuscules : pareil.\n  - Une heure s'écrit 22h15 ou 22:15.\n  - Une erreur ne coûte rien : retourne\n    chercher et réessaie.\n\n----------------------------------------------\n\n  CONSEILS\n  - Lis TOUS les documents des 2 pièces.\n  - Certains documents sont des pièges :\n    ils ne servent à rien.\n  - Note les nombres sur un papier.\n  - L'énigme dit souvent où chercher.\n\n----------------------------------------------\n\n  SAUVEGARDE\n  Ta progression est enregistrée sur ton\n  compte. Avec \"Charger un level\", tu peux\n  rejouer un niveau déjà débloqué.\n\n==============================================\n          Bonne chance...\n     et ne reste pas coincé trop longtemps.\n==============================================" ,
+    "porte" : {
+        "1" : "________________\n| |____________| |\n| |            | |\n| | ---------- | |\n| | |        | | |\n| | |        | | |\n| | ---------- | |\n| |            | |\n| |          o | |\n| | ---------- | |\n| | |        | | |\n| | |        | | |\n| | ---------- | |\n| |            | |\n|________________|",
+        "2" : "________________\n| |_________| :  |\n| |         |: : |\n| | ------- | :  |\n| | |     | |: : |\n| | |     | | :  |\n| | ------- |: : |\n| |         | :  |\n| |       o |: : |\n| | ------- | :  |\n| | |     | |: : |\n| | |     | | :  |\n| | ------- |: : |\n| |         | :  |\n|________________|",
+        "3" : "________________\n| |______|: : :  |\n| |      | : : : |\n| | ---- |: : :  |\n| | |  | | : : : |\n| | |  | |: : :  |\n| | ---- | : : : |\n| |      |: : :  |\n| |    o | : : : |\n| | ---- |: : :  |\n| | |  | | : : : |\n| | |  | |: : :  |\n| | ---- | : : : |\n| |      |: : :  |\n|________________|",
+        "4" : "________________\n| |____|: : : :  |\n| |    | : : : : |\n| |    |: : : :  |\n| |    | : : : : |\n| |    |: : : :  |\n| |    | : : : : |\n| |    |: : : :  |\n| |  o | : : : : |\n| |    |: : : :  |\n| |    | : : : : |\n| |    |: : : :  |\n| |    | : : : : |\n| |    |: : : :  |\n|________________|",
+        "5" : "________________\n| |_| : : : : :  |\n| | |: : : : : : |\n| | | : : : : :  |\n| | |: : : : : : |\n| | | : : : : :  |\n| | |: : : : : : |\n| | | : : : : :  |\n| | |: : : : : : |\n| | | : : : : :  |\n| | |: : : : : : |\n| | | : : : : :  |\n| | |: : : : : : |\n| | | : : : : :  |\n|________________|",
+        "6" : "________________\n| | : : : : : :  |\n| |: : : : : : : |\n| | : : : : : :  |\n| |: : : : : : : |\n| | : : : : : :  |\n| |: : : : : : : |\n| | : : : : : :  |\n| |: : : : : : : |\n| | : : : : : :  |\n| |: : : : : : : |\n| | : : : : : :  |\n| |: : : : : : : |\n| | : : : : : :  |\n|________________|"
+    }
+}
