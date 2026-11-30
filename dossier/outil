@@ -1,0 +1,120 @@
+import os
+import json
+import lucia
+import time
+import hashlib
+
+def clear() :
+    os.system("cls" if os.name == "nt" else "clear")
+
+def login(ID) :
+    with open("Login.json", "r", encoding="utf-8") as f:
+        donnees = json.load(f)
+        bit = 0
+    while bit != 1 :
+        clear()
+        print(" === Login ===\n","1. Crée un utilisateur\n" , "2. Se connecte")
+        try :
+            saisi = int(input("Choisir(0 pour le menu principale) : "))
+        except ValueError :
+            input('Choisi un menu fait pas chier...')
+            continue
+        if saisi == 0 :
+            bit = 1
+            return ID
+        if saisi == 1 :
+            Nouvel_ID = donnees["Prochain_user"] + 1
+            while True :
+                clear()
+                print("=== Cree votre utilisateur ===")
+                username = str(input("Rentre votre username (au moins 2 caractaire) : "))
+                if len(donnees) == 1 and len(username) > 1 :
+                    ID_utilisateur = donnees["Prochain_user"]
+                    break
+                else :
+                    verif = 1
+                    for info in donnees.values() :
+                        if isinstance(info, dict) and username == info["user"] or len(username) <= 1 :
+                            input("Saisir un username disponible...")
+                            verif = 0
+                            break
+                    if verif != 0 :
+                        ID_utilisateur = donnees["Prochain_user"]
+                        break
+            while True :
+                clear()
+                print("=== Cree votre utilisateur ==="); print(f"Rentre votre username (au moins 2 caractaire) : {username}")
+                mdp = hashlib.sha256((str(input("Rentre votre mot de passe (au moins 2 caractaire) : "))).encode()).hexdigest()
+                if len(mdp) > 1 :
+                    break
+                else :
+                    input("Saisir un mot de passe comforme...")
+            donnees[str(donnees["Prochain_user"])] = {
+                "user" : username,
+                "mdp" : mdp,
+                "level" : 1
+            }
+            donnees["Prochain_user"] = Nouvel_ID
+            with open("Login.json", "w", encoding="utf-8") as f:
+                json.dump(donnees, f, indent=4, ensure_ascii=False)
+            print(f"Connecte en tant que {username}")
+            time.sleep(2)
+            return ID_utilisateur
+            
+        if saisi == 2 :
+            ID_utilisateur = 0
+            if len(donnees) != 1 :
+                while True :
+                    test = 0
+                    clear()
+                    print("=== Connecte vous ===")
+                    user = str(input("Saisir votre usrename : "))
+                    for n, info in donnees.items() :
+                        if isinstance(info, dict) and user == info["user"] :
+                            test = 1
+                            ID_utilisateur = n
+                            break
+                    if test != 1 :
+                        input("Saisir un username inscrit, appuie sur entré pour recomencé.")
+                    elif test == 1 :
+                        mdp = hashlib.sha256((str(input("Saisir votre mot de passe : "))).encode()).hexdigest()
+                        if mdp == donnees[n]["mdp"] :
+                            print(f"Connecte en tant que {donnees[n]["user"]}")
+                            time.sleep(2)
+                            break
+                        else :
+                            input("Mot de passe incorect...")
+            else :
+                input("Pas de compte crée...")
+            return ID_utilisateur
+def login2(ID) :
+    with open("Login.json", "r", encoding="utf-8") as f:
+        donnees = json.load(f)
+    bit = 0
+    while bit != 1 :
+        clear()
+        print(" === Login ===\n","1. Se deconnecte\n" , "2. Supprime son compte")
+        try :
+            saisi = int(input("Choisir(0 pour le menu principale) : "))
+        except ValueError :
+            input('Choisi un menu fait pas chier...')
+            continue
+        if saisi == 0 :
+            bit = 1
+        if saisi == 1 :
+            return 0
+        if saisi == 2 :
+            while True :
+                clear()
+                verif = str(input("Vous voulez vraiment supprime votre utilisateur ? (y/n) : ")).upper().strip()
+                if verif == "Y" :
+                    del donnees[str(ID)]
+                    with open("Login.json", "w", encoding="utf-8") as f:
+                        json.dump(donnees, f, indent=4, ensure_ascii=False)
+                    break
+                elif verif == "N" :
+                    break
+                else :
+                    input("Votre saisi n'est pas coforme, recommence...")
+            print("bonjour")
+            return 0
